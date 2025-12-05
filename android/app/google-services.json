@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "34694823666",
+    "project_id": "appjrx",
+    "storage_bucket": "appjrx.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:34694823666:android:47167ac3a442b934ae1a6b",
+        "android_client_info": {
+          "package_name": "com.appjrx"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClV3zrj7AwAQioOIje4JtJPkJUxrKhPEs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
